@@ -5,6 +5,21 @@ Welcome, traveler. Bring a towel, a cup of tea, and a healthy suspicion of softw
 Most modern AI stacks behave like a panicked researcher licking a bridge to test its structural integrity while burning the energy output of a small star. My work takes the opposite route: **turning on the spectral lights** with deterministic integer math, asymmetric cryptography, and human-centered governance—and channeling those foundations into **art, procedural music, and restorative creative coding** that runs offline without a nuclear-reactor-sized GPU cluster.
 
 ---
+## 🗄️ A Digital Cabinet of Curiosities (Where Pure Math Meets Pixel Art)
+
+If you browse the 198 repositories here, you might wonder how formal theorem proofs, Freedom of Information indexers, felt-piano pinball games, and interactive Van Gogh canvases ended up under the same roof.
+
+Think of this profile less as a polished corporate product suite and more as an open-source *wunderkammer*—a digital cabinet of curiosities where **every exhibit runs on the exact same underlying clockwork**.
+
+All of these projects are built around a single creative constraint: **zero floating-point math (`FP_OPS = 0`), zero external dependencies, and offline-first execution on modest mobile hardware.** That strict engineering diet creates an unexpected bridge between rigorous systems work and restorative art:
+
+* **Deterministic Physics -> Tactile Play:** The same fixed-point integer math used to guarantee bit-for-bit reproducible audit logs (`anima-core-uplift`) also powers fluid Verlet ribbon scarves, *sumi-e* ink brushes, and 36 px pinball flippers without heavy game engines (`Cosmic-Ballet-Traversal`, `Underground-Soul-Pinball`).
+* **Contradiction Detection -> Non-Euclidean Worlds:** The topological rules used to flag missing or conflicting records as `UNESTABLISHED` rather than guessing (`ndh-mimeograph-engine`) are the exact same rules governing timeline puzzles and labyrinth transitions (`Spectral-Labyrinth-Engine`).
+* **Exact Integer Ratios -> Procedural Music:** Avoiding decimal approximations keeps structural geometry clean (`invariant-logic-engine`) while tuning browser-based WebAudio synthesizers to pure harmonic chimes, pentatonic wind ensembles, and 8-bit chiptunes (`zen-acoustic-thoughtboard`, `Celtic-Shodo-Wind-Odyssey`).
+* **Hardware Scarcity -> Universal Access:** Building tools that fit in under 150 KB and run offline on a constrained ARM64 device means both civic researchers (`Berne-Provenance-Toolkit`, `federated-foi-nexus`) and casual visitors (`Immersive-Van-Gogh-Canvas`) can open and run everything instantly—no cloud accounts, GPUs, or paywalls required.
+
+**A Field Note on Jank:** Because this cabinet spans rapid single-session sketches alongside deeply verified systems, **some repositories are noticeably jankier than others**. Earlier experiments were built fast to test an idea and left as-is; newer repositories try to be upfront about their rough edges, known limitations, and exact test coverage right in their READMEs. Bring a sense of adventure (and your towel).
+
 
 ## 🧭 Epistemic Honesty: Beautiful Interfaces, Deterministic Math
 I build systems that are **interpretable, energy-efficient, structure-aware, and ethically visible**:
