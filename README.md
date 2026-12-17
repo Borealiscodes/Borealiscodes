@@ -9,19 +9,21 @@ Most modern AI stacks behave like a panicked researcher licking a bridge to test
 
 If you browse the 198 repositories here, you might wonder how formal theorem proofs, Freedom of Information indexers, felt-piano pinball games, and interactive calligraphy canvases ended up under the same roof.
 
-Think of this profile less as a polished corporate product suite and more as an open-source *wunderkammer*—a digital cabinet of curiosities where **every exhibit runs on the exact same underlying clockwork**.
+Think of this profile less as a polished corporate product suite and more as an open-source *wunderkammer*—a digital cabinet of curiosities documenting an evolution from speculative AI geometry to deterministic, bare-metal engineering.
 
-All of these projects are built around a single creative constraint: **zero floating-point math (`FP_OPS = 0`), zero external dependencies, and offline-first execution on modest mobile hardware.** That strict engineering diet creates an unexpected bridge between rigorous systems work, classic 8-bit/16-bit console tricks, and restorative art:
+### How the Cabinet Evolved
 
-* **Deterministic Physics -> Tactile Play:** The same fixed-point integer math (`Q16.16` / `Q32.32`) used to guarantee bit-for-bit reproducible audit logs also powers fluid Verlet ribbon physics, digital ink brushes, and 60 Hz pinball mechanics without heavy game engines.
-* **Classic Console & Raster Tricks -> Lightweight Worlds:** Instead of modern GPU shaders, the games lean on old-school hardware survival techniques—**Mode 7-style affine scanline transformations**, lookup-table (`LUT`) trigonometry, bit-packed tilemaps, spatial error-diffusion dithering, and cycle-accurate 6502-style state stepping—to squeeze rich visuals out of tiny budgets.
-* **Contradiction Detection -> Non-Euclidean Worlds:** The topological rules used to flag missing or conflicting records as `UNESTABLISHED` rather than guessing are the exact same rules governing timeline puzzles and labyrinth transitions.
-* **Exact Integer Ratios & Raw Synthesis -> Procedural Music:** Avoiding decimal approximations keeps structural geometry clean while driving browser-based WebAudio synthesizers with **raw Fourier square waves, triangle-wave basslines, LFSR noise percussion, and low-pass filtered chip-piano voices** tuned to pure harmonic intervals.
-* **Hardware Scarcity -> Universal Access:** Building tools that fit in tiny footprints and run offline on constrained ARM64 devices means both independent researchers and casual visitors can open and run everything instantly—no cloud accounts, GPUs, or paywalls required.
+* **The Early Shelves (Speculative & Eclectic):** Earlier repositories were conceptual—and at times somewhat misguided—explorations into **spectral geometry, soft manifolds, and using Zen framing or conversational "posture" to steer LLM outputs**. While fun to experiment with, hitting a fundamental reality check reshaped the work: **you cannot genuinely inspect, verify, or enforce geometric invariants on a black-box commercial LLM API** the way you can with open weights or deterministic code.
+* **The Later Shelves (Deterministic Clockwork):** Newer projects pivot sharply toward **zero floating-point math (`FP_OPS = 0`), zero external dependencies, and offline-first execution on modest mobile hardware.** That strict engineering diet creates an unexpected bridge between rigorous systems work, classic 8-bit/16-bit console tricks, and restorative art:
+  * **Deterministic Physics -> Tactile Play:** The same fixed-point integer math (`Q16.16` / `Q32.32`) used to guarantee bit-for-bit reproducible audit logs also powers fluid Verlet ribbon physics, digital ink brushes, and 60 Hz pinball mechanics without heavy game engines.
+  * **Classic Console & Raster Tricks -> Lightweight Worlds:** Instead of modern GPU shaders, the games lean on old-school hardware survival techniques—**Mode 7-style affine scanline transformations**, lookup-table (`LUT`) trigonometry, bit-packed tilemaps, spatial error-diffusion dithering, and cycle-accurate 6502-style state stepping—to squeeze rich visuals out of tiny budgets.
+  * **Contradiction Detection -> Non-Euclidean Worlds:** The topological rules used to flag missing or conflicting records as `UNESTABLISHED` rather than guessing are the exact same rules governing timeline puzzles and labyrinth transitions.
+  * **Exact Integer Ratios & Raw Synthesis -> Procedural Music:** Avoiding decimal approximations keeps structural geometry clean while driving browser-based WebAudio synthesizers with **raw Fourier square waves, triangle-wave basslines, LFSR noise percussion, and low-pass filtered chip-piano voices** tuned to pure harmonic intervals.
+  * **Hardware Scarcity -> Universal Access:** Building tools that fit in tiny footprints and run offline on constrained ARM64 devices means both independent researchers and casual visitors can open and run everything instantly—no cloud accounts, GPUs, or paywalls required.
 
-**A Field Note on Jank:** Because this cabinet spans rapid single-session sketches alongside formally verified systems, **some repositories are noticeably jankier than others**. Earlier experiments were built fast to test an idea and left as-is; newer repositories try to be upfront about their rough edges, known limitations, and exact test status right in their READMEs. Bring a sense of adventure (and your towel).
+**A Field Note on Jank:** Because this cabinet preserves both the early conceptual detours and the later bare-metal builds, **some repositories are noticeably jankier than others**. Earlier experiments were built fast to test an idea and left as-is; newer repositories try to be upfront about their rough edges, known limitations, and exact test status right in their READMEs. Bring a sense of adventure (and your towel).
 
-
+---
 
 ## 🧭 Epistemic Honesty: Beautiful Interfaces, Deterministic Math
 I build systems that are **interpretable, energy-efficient, structure-aware, and ethically visible**:
