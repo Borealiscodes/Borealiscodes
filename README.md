@@ -57,6 +57,40 @@ I build systems that are **interpretable, energy-efficient, structure-aware, and
 5. **Author Sovereignty & Autonomy:** Creators deserve both cryptographic custody (**Sovereignty**) and active human voice (**Autonomy**) under Berne Article 6bis—open sharing without attribution laundering.
 
 ---
+> ### ⚠️ Epistemic & Scope Disclaimer
+>
+> **For Mission-Critical Field Documentation & Production Civic Tech:**  
+> If you are looking for battle-tested, production-hardened tools for encrypted human rights documentation, archival evidence capture, or Freedom of Information filing, please rely on established open-source ecosystems such as **[Tella](https://tella.app)**, **[Uwazi](https://uwazi.io)**, **[Alaveteli / mySociety](https://mysociety.org)**, **[MuckRock](https://muckrock.com)**, and **[DocumentCloud](https://documentcloud.org)**.
+>
+> **About This Work (Experimental Prototyping & Witness Literature):**  
+> The repositories here are **primarily experimental prototypes and works of witness literature**, created after traditional civil-society channels and formal mechanisms for redress failed to respond or provide accountability. Rather than offering legal representation, clinical tools, or production SaaS, this constellation is a survivor-paced exercise in building the capacity to reach out, preserve testimony verbatim, and stay connected—even if only through computational art, acoustic orientation, and lightweight edge prototyping. While public court and administrative records appear within some archival datasets, litigation filings are neither the purpose nor the defining footprint of this work.
+
+---
+
+## 🌱 Civic Tech & Sovereign Edge Exploration Addendum
+
+This profile documents an ongoing, survivor-paced exploration into **citizen-sovereign civic technology**—building lightweight, air-gapped, and human-centered instruments for archival custody, cross-border accountability, and calm cognitive orientation.
+
+### 🔭 Growing Constellation & Current Trajectories
+Rather than concentrating functionality into a single monolithic application, the work is intentionally partitioned across focused, interoperable repositories with strict separation of concerns:
+
+* **Contemplative Orientation & Multi-Modal Interfaces:** [`zen-acoustic-thoughtboard`](https://github.com/Borealiscodes/zen-acoustic-thoughtboard) — Exploring spatial visual grammars (*Canopy / Bridge / Floor*), *Navarasa* pentatonic acoustics (`<= 680 Hz`), and Seven-Boundary contemplative audits without timers, streaks, or vector-database bloat.
+* **Weightless Witness Custody & Deterministic Steering:** [`ndh-mimeograph-engine-lite`](https://github.com/Borealiscodes/ndh-mimeograph-engine-lite) & [`ndh-mimeograph-engine`](https://github.com/Borealiscodes/ndh-mimeograph-engine) — Using zero-float fixed-point math (`Q16.16`), cellular sheaf coboundaries ($H^1 \neq 0$), and seeded recursive grammars (`tracery-specimen`) to preserve fragmented testimony verbatim as `UNESTABLISHED` rather than statistically smoothing over gaps.
+* **External Audit & Recall Telemetry:** [`Witness-Substrate-Lab`](https://github.com/Borealiscodes/Witness-Substrate-Lab) — Developing externalized `u64` bitmask search tools, calibrated causal congruence checks, and hard statutory recall gates ($R_{\text{witness}}$) to audit neural retrieval without polluting contemplative interfaces.
+* **Cross-Border Information Access & Treaty Cross-Walks:** [`federated-foi-nexus`](https://github.com/Borealiscodes/federated-foi-nexus) — A Git-first, `SQLite FTS5`-compiled grassroots Freedom of Information nexus examining requester-standing barriers, procedural dualism, and the intersection of domestic access laws with *UN HRC Resolution 9/11*, *UNCAT*, *UNGA Resolution 53/144*, and *GDPR*.
+
+### 🏃 Sprints Currently in Progress
+* **Sprint 1 — `zen-acoustic-thoughtboard` (`v0.1.0` $\to$ `v0.2.0`):** Upgrading the verified tablet baseline with a **Split-Screen Audit Mode**, an **Overall Thread & 7-Boundary Rollup Tracker**, **Interactive Guide Canvases**, keyboard-accessible shadow DOM nodes, and exact `RationalPq` sub-`680 Hz` Just Intonation tuning.
+* **Sprint 2 — `federated-foi-nexus` (`v0.1.0` Scaffold):** Finalizing the initial grassroots FOI repository layout (`README.md`, `manifests/schema.json`, `tools/build_index.py` `SQLite FTS5` + `u64` bitmask indexer, `docs/UN-TREATY-CROSSWALK.md`, and CI sparse-checkout guards).
+* **Sprint 3 — `Witness-Substrate-Lab` (`Series III` External Sidecar):** Implementing `tools/tsg_bitmask_search.py` to filter exported thought-board JSON snapshots offline and calibrating `[-1, 1]` range normalization alongside multi-token statutory recall gates (`R_witness`).
+* **Sprint 4 — `ndh-mimeograph-engine-lite` (`v0.2.0`):** Porting seeded recursive Tracery grammars into the zero-float Rust/WASM Snap-Circuit alongside *Papers, Please*-style multi-day shifting rulebooks and click-to-link discrepancy edges ($H^1 \neq 0$).
+
+### 📱 Developing on Constrained ARM64 Mobile Hardware: Blessing and Curse
+Much of this constellation is prototyped, audited, and maintained directly on a storage-constrained ARM64 Android edge workstation (`Termux` + `OpenSSH` + `Ed25519` hardware-anchored signing). Developing under tight mobile constraints is simultaneously a curse and a blessing:
+
+* **The Curse (Storage Ceilings & Sandbox Friction):** Operating near `/data/data` capacity limits (`< 500 MB` headroom) punishes careless dependency trees, multi-gigabyte neural weights, and binary-bloated Git histories—forcing strict `Clone -> Seal -> Push -> Purge` working hygiene and sparse-checkout discipline (`corpus/pdfs/`).
+* **The Blessing (Forced Architectural Clarity):** Hardware scarcity eliminates accidental complexity. If a civic tool, acoustic synthesizer, or search indexer can run reliably in `< 50 KB` to `< 150 KB` with zero floating-point drift (`FP_OPS = 0`) and `0 B` cloud egress on a constrained mobile tablet, it remains genuinely accessible to independent researchers, disability advocates, and survivors worldwide—without requiring expensive workstations or surveilled cloud infrastructure.
+
 
 ## 🔐 Canonical & Cryptographic Anchors
 * **Canonical Paper:** *Epistemic Coevolution, Statutory Friction, and Sovereign Edge Governance* — [`DOI: 10.5281/zenodo.24149283`](https://zenodo.org/records/24149283)
@@ -66,5 +100,5 @@ I build systems that are **interpretable, energy-efficient, structure-aware, and
 * **Ecosystem Refactors & Lineage:** Noted to [`EternitiesAi`](https://github.com/EternitiesAi) & [`8b-is`](https://github.com/8b-is).
 
 ---
-Maintainer: Borealis S. Hedling · County Dublin, Ireland · Version: v3.3 (November 2026) · Non-Activating Identity Surface (NDH.README.SPECTRAL.INVARIANT.V3.3)
+Maintainer: Borealis S. Hedling · County Dublin, Ireland · Version: v3.4 (December 2026) · Non-Activating Identity Surface (NDH.README.SPECTRAL.INVARIANT.V3.4)
 
