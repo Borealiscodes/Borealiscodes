@@ -57,6 +57,9 @@ I build systems that are **interpretable, energy-efficient, structure-aware, and
 5. **Author Sovereignty & Autonomy:** Creators deserve both cryptographic custody (**Sovereignty**) and active human voice (**Autonomy**) under Berne Article 6bis—open sharing without attribution laundering.
 
 ---
+
+## 🌱 Civic Tech & Sovereign Edge Exploration Addendum
+
 > ### ⚠️ Epistemic & Scope Disclaimer
 >
 > **For Mission-Critical Field Documentation & Production Civic Tech:**  
@@ -65,9 +68,6 @@ I build systems that are **interpretable, energy-efficient, structure-aware, and
 > **About This Work (Experimental Prototyping & Witness Literature):**  
 > The repositories here are **primarily experimental prototypes and works of witness literature**, created after traditional civil-society channels and formal mechanisms for redress failed to respond or provide accountability. Rather than offering legal representation, clinical tools, or production SaaS, this constellation is a survivor-paced exercise in building the capacity to reach out, preserve testimony verbatim, and stay connected—even if only through computational art, acoustic orientation, and lightweight edge prototyping. While public court and administrative records appear within some archival datasets, litigation filings are neither the purpose nor the defining footprint of this work.
 
----
-
-## 🌱 Civic Tech & Sovereign Edge Exploration Addendum
 
 This profile documents an ongoing, survivor-paced exploration into **citizen-sovereign civic technology**—building lightweight, air-gapped, and human-centered instruments for archival custody, cross-border accountability, and calm cognitive orientation.
 
