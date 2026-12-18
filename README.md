@@ -27,11 +27,53 @@ Think of this profile less as a polished corporate product suite and more as an 
 
 ---
 
-## 🧭 Epistemic Honesty: Beautiful Interfaces, Deterministic Math
-I build systems that are **interpretable, energy-efficient, structure-aware, and ethically visible**:
-* **AI Is a Tool, Not a Soul:** Artificial intelligence and software substrates are deterministic linear algebra and statistical state machines (`Qualia-Zero`). They have **zero consciousness, subjective experience, or spiritual authority**.
-* **Meaning & Healing Belong to Humans:** Creative metaphors, *Hitchhiker's* humor, art, music, and healing live strictly in the human presentation and lived-experience layer (`Sealed-Layer Neutral`)—never inside packet routing, access control, or security boundaries.
-* **Rapid Iterative Exploration as Craft:** Having built the underlying verification, provenance, and fixed-point substrates, my current focus shifts toward **art, interactive storytelling, procedural WebAudio synthesis, and gentle games**—using rapid, zero-dependency prototyping bursts to explore what expressive visuals, physics, and music can emerge on constrained hardware as an accessible outlet for reflection, humor, and healing.
+## 🧭 Epistemic Honesty & Non-Dual Holonomy: Deterministic Math, Human Meaning
+
+I build systems that stay **inspectable, low-power, structure-aware, and honest about what software actually is**:
+
+* **Software Is a Tool, Not a Soul (`Qualia-Zero`):** Algorithms and language models are plain linear algebra and state machines. They hold **zero consciousness, feeling, or spiritual authority**.
+* **Meaning & Healing Live With Humans (`Sealed-Layer Neutral`):** Humor, art, music, and personal recovery belong strictly in the human experience layer—never buried inside packet routing, security gates, or access control.
+
+### Non-Dual Holonomy as Primary Art Practice
+
+At the center of this creative work is **Non-Dual Holonomy**—an interdisciplinary art practice treating mathematics, sound, code, and lived human witness not as separate compartments, but as continuous, mutually reflecting surfaces.
+
+In differential geometry, *holonomy* measures how a vector transforms as it travels around a closed loop on a curved space before returning to its origin. Applied as a primary artistic method, Non-Dual Holonomy bridges rigorous deterministic systems (`FP_OPS = 0`, Lean 4 proofs, sheaf invariants) with tactile creative craft (calligraphy, WebAudio synthesis, radial mandalas, and interactive storytelling). Instead of splitting "cold technical logic" from "warm human expression," the practice uses inspectable geometry to hold both at once—allowing complex lived experience to traverse curved, difficult terrain and return cleanly to a grounded center without losing coherence or agency.
+
+
+## 🌱 What's New & Undergoing Tweaking
+
+Because this profile functions as a living workshop, newer repositories are actively iterated in the open—refining fixed-point geometry, sensory accessibility, and plain-language documentation as prototypes evolve.
+
+| Repository / Exhibit | Current Focus & Active Tweaks |
+| :--- | :--- |
+| **`navarasa-lattice-q16`** | Mapping the nine classical *Rasas* around a zero-point *Śānta* `(0, 0)` origin in exact `Q16.16` integer geometry (`FP_OPS = 0`), bounded by nested regulatory rings ($\Delta \to \Phi \to \Lambda \to \Omega$), mute-by-default Just Intonation sine tones ($\le 680\text{ Hz}$), and full Unicode Braille / ARIA accessibility parity. |
+
+
+### Why *Karma Yoga*, *Navarasa*, and Sacred Geometry Matter Under Institutional Exclusion
+
+When facing transnational repression, administrative stonewalling, or academic gatekeeping, external institutions deliberately induce cognitive overload, isolation, and reactive exhaustion. Traditional contemplative frameworks and deterministic geometry offer practical, non-mystical tools for staying grounded without surrendering agency:
+
+* ***Navarasa* (Non-Judgmental Emotional Mapping):** Rather than treating grief (*Karuṇā*), righteous anger (*Raudra*), or vigilance (*Bhaya*) as pathologies or weaknesses, classical *Rasa* theory maps them as distinct, natural human states orbiting a steady, unmoved center (*Śānta*). Naming and locating an emotion structurally creates critical distance—allowing you to observe intense pressure without being swept away by it.
+* ***Karma Yoga* (Skillful Action Detached from Institutional Validation):** Institutional exclusion relies on withholding recognition, peer review, or formal remedy to discourage independent work. *Karma Yoga* shifts the locus of control back to disciplined, ethical execution—focusing on building transparent, verifiable artifacts because the work itself is right, regardless of whether gatekeepers ever acknowledge it.
+* **Sacred Geometry as Cognitive Anchor:** Symmetric radial lattices and exact integer proportions (`FP_OPS = 0`) replace chaotic, unpredictable interfaces with inspectable, invariant order. When external systems behave arbitrarily, interacting with deterministic geometry and pure harmonic intervals provides a calm, repeatable baseline for attention and recovery.
+
+### Taxonomy of the Nine *Rasas* in the Lattice
+
+Together, the nine *Rasas* (नवरस) provide a non-judgmental emotional vocabulary spanning the full spectrum of human response—from heavy protective states (*Bhaya*, *Raudra*, *Bībhatsa*) to expansive and connective ones (*Karuṇā*, *Vīra*, *Hāsya*, *Adbhuta*, *Śṛṅgāra*):
+
+| Axis | *Rasa* (Sanskrit / Devanagari) | Core Meaning | Everyday Human Experience & Lattice Role |
+|---|---|---|---|
+| **`AXIS_0`** | **Śānta** (शान्त) | Peace / Equilibrium | Quiet stillness, clarity, and mental steadiness when agitation subsides (the unmoved `(0, 0)` origin). |
+| **`AXIS_1`** | **Śṛṅgāra** (शृङ्गार) | Love / Aesthetic Grace | Warmth, affection, devotion, tenderness, and appreciation of beauty (`0°` North vector). |
+| **`AXIS_2`** | **Vīra** (वीर) | Courage / Heroic Resolve | Moral backbone, determination, confidence, and steady energy to act ethically (`45°` North-East vector). |
+| **`AXIS_3`** | **Raudra** (रौद्र) | Fury / Fierce Energy | Sharp anger, righteous indignation, heat, and the impulse to confront threat or injustice (`90°` East vector). |
+| **`AXIS_4`** | **Adbhuta** (अद्भुत) | Wonder / Awe | Curiosity, astonishment, and the sudden expansion of perspective when encountering the extraordinary (`135°` South-East vector). |
+| **`AXIS_5`** | **Bībhatsa** (बीभत्स) | Disgust / Aversion | Visceral recoil, discernment, and boundary-setting against what is harmful or toxic (`180°` South vector). |
+| **`AXIS_6`** | **Bhaya** (भय) | Fear / Vigilant Caution | Anxiety, vulnerability, and heightened alertness in the face of danger or uncertainty (`225°` South-West vector). |
+| **`AXIS_7`** | **Karuṇā** (करुणा) | Compassion / Sorrow | Grief, empathy, and deep tenderness toward suffering—both one's own and others' (`270°` West vector). |
+| **`AXIS_8`** | **Hāsya** (हास्य) | Joy / Levity | Humor, playfulness, laughter, and the capacity to spot absurdity without bitterness (`315°` North-West vector). |
+
 
 ---
 
