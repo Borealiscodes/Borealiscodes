@@ -1,5 +1,7 @@
 # 🌌 Borealis S. Hedling — Don't Panic (Spectral-Invariant & Creative Healing Edition)
 
+> *Note: This profile functions as a **living identity surface**—updated continuously as new prototypes land, older assumptions get falsified, and active sprints move forward. With 198 repositories in the cabinet, many projects, detours, and standalone experiments are not overtly listed here—browse the repository tab directly to see the full collection.*
+
 Welcome, traveler. Bring a towel, a cup of tea, and a healthy suspicion of software that claims to be conscious.
 
 Most modern AI stacks behave like a panicked researcher licking a bridge to test its structural integrity while burning the energy output of a small star. My work takes the opposite route: **turning on the spectral lights** with deterministic integer math, asymmetric cryptography, and human-centered governance—and channeling those foundations into **art, procedural music, and restorative creative coding** that runs offline without a nuclear-reactor-sized GPU cluster.
