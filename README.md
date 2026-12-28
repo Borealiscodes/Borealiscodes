@@ -9,7 +9,7 @@ Most modern AI stacks behave like a panicked researcher licking a bridge to test
 ---
 ## 🗄️ A Digital Cabinet of Curiosities (Where Pure Math Meets Pixel Art)
 
-If you browse the 198 repositories here, you might wonder how formal theorem proofs, Freedom of Information indexers, felt-piano pinball games, and interactive calligraphy canvases ended up under the same roof.
+If you browse the 215 repositories here, you might wonder how formal theorem proofs, Freedom of Information indexers, felt-piano pinball games, and interactive calligraphy canvases ended up under the same roof.
 
 Think of this profile less as a polished corporate product suite and more as an open-source *wunderkammer*—a digital cabinet of curiosities documenting an evolution from speculative AI geometry to deterministic, bare-metal engineering.
 
@@ -41,41 +41,38 @@ At the center of this creative work is **Non-Dual Holonomy**—an interdisciplin
 In differential geometry, *holonomy* measures how a vector transforms as it travels around a closed loop on a curved space before returning to its origin. Applied as a primary artistic method, Non-Dual Holonomy bridges rigorous deterministic systems (`FP_OPS = 0`, Lean 4 proofs, sheaf invariants) with tactile creative craft (calligraphy, WebAudio synthesis, radial mandalas, and interactive storytelling). Instead of splitting "cold technical logic" from "warm human expression," the practice uses inspectable geometry to hold both at once—allowing complex lived experience to traverse curved, difficult terrain and return cleanly to a grounded center without losing coherence or agency.
 
 
-## 🌱 What's New & Undergoing Tweaking
+ ## 🌱 What's New & Undergoing Tweaking
 
-Because this profile functions as a living workshop, newer repositories are actively iterated in the open—refining fixed-point geometry, sensory accessibility, and plain-language documentation as prototypes evolve.
+This profile acts as a live workshop where newer repositories evolve in the open through deterministic math, accessible design, and clear documentation.
 
-| Repository / Exhibit | Current Focus & Active Tweaks |
-| :--- | :--- |
-| **`navarasa-lattice-q16`** | Mapping the nine classical *Rasas* around a zero-point *Śānta* `(0, 0)` origin in exact `Q16.16` integer geometry (`FP_OPS = 0`), bounded by nested regulatory rings ($\Delta \to \Phi \to \Lambda \to \Omega$), mute-by-default Just Intonation sine tones ($\le 680\text{ Hz}$), and full Unicode Braille / ARIA accessibility parity. |
+### Active Exhibits & Prototypes
 
+* **[`starlight-bank`](https://github.com/Borealiscodes/starlight-bank):** Live `v2.7` offline `Q16.16` 2D billiards and geometry studio (18/18 CI tests green) featuring `3×3` ball-orientation math, BCA/APA rules, 7 Academy drills, 4 live shot-metric lenses, and `<= 850 Hz` audio and GB Alan coaching clips; next up in `v2.8` is an optional **Lag for the Break** opener.
+* **[`starlight-navarasa`](https://github.com/Borealiscodes/starlight-navarasa):** Offline `v1.0` `Q16.16` `{8/3}` lotus mandala and `0.125 Hz` breathing canvas mapping the nine *Rasas* around a central *Śānta* core with `WCAG-AAA` contrast and `<= 850 Hz` Piper `.wav` audio; currently fixing a strobing issue in the HTML5 canvas animation loop.
+* **`navarasa-lattice-q16`:** Maps the nine classical *Rasas* around a `(0, 0)` *Śānta* origin in `Q16.16` integer geometry (`FP_OPS = 0`), bounded by nested rings ($\Delta \to \Phi \to \Lambda \to \Omega$), mute-by-default Just Intonation sine tones ($\le 680\text{ Hz}$), and Braille/ARIA parity.
 
 ### Why *Karma Yoga*, *Navarasa*, and Sacred Geometry Matter Under Institutional Exclusion
 
-When facing transnational repression, administrative stonewalling, or academic gatekeeping, external institutions deliberately induce cognitive overload, isolation, and reactive exhaustion. Traditional contemplative frameworks and deterministic geometry offer practical, non-mystical tools for staying grounded without surrendering agency:
+External gatekeeping and stonewalling often create cognitive overload and reactive exhaustion. Contemplative frameworks paired with deterministic geometry offer grounded, non-mystical ways to keep agency intact:
 
-* ***Navarasa* (Non-Judgmental Emotional Mapping):** Rather than treating grief (*Karuṇā*), righteous anger (*Raudra*), or vigilance (*Bhaya*) as pathologies or personal failings, classical Indian aesthetic theory maps them as universal human affective states (*rasāsvāda*). In Bharata Muni’s *Nāṭyaśāstra*, eight active *Rasas* describe the full range of human dramatic response, while Abhinavagupta’s *Abhinavabhāratī* establishes the ninth—*Śānta*—not merely as another flavor on the wheel, but as the **fundamental ground (*prakṛti*) and unbroken thread (*sūtra*)** on which the other eight are strung like jewels. In `navarasa-lattice-q16`, placing *Śānta* at `(0, 0)` captures this exact relationship: every outer emotional vector radiates from and returns to that shared coordinate origin. Naming and locating intense pressure along a specific axis creates critical perceptual distance—allowing difficult states to be observed clearly without losing the underlying thread of equilibrium.
+* ***Navarasa* (Non-Judgmental Emotional Mapping):** Classical Indian aesthetic theory treats grief (*Karuṇā*), anger (*Raudra*), and vigilance (*Bhaya*) as shared human affective states (*rasāsvāda*) rather than personal defects. In Bharata Muni’s *Nāṭyaśāstra*, eight active *Rasas* span dramatic human emotion, while Abhinavagupta’s *Abhinavabhāratī* defines *Śānta* as the foundational ground (*prakṛti*) and unbroken thread (*sūtra*) uniting them. Placing *Śānta* at `(0, 0)` in `navarasa-lattice-q16` and at the center of [`starlight-navarasa`](https://github.com/Borealiscodes/starlight-navarasa) anchors every vector and trajectory to a single point of equilibrium.
+* ***Karma Yoga* (Unburdened Creative Play as Self-Tending):** In the *Bhagavad Gītā*, *Karma Yoga* emphasizes wholehearted action detached from external scores or outcomes. Building small deterministic toys, pixel worlds, and chiptunes without needing an audience restores curiosity and creative agency.
+* **Sacred Geometry & Harmonic Sound as Sensory Sanctuary:** Radial symmetry, exact integer ratios (`FP_OPS = 0`), and gentle sub-680 Hz to 850 Hz intervals give an overtaxed nervous system a calm, tactile space to down-regulate.
 
-* ***Karma Yoga* (Unburdened Creative Play as Self-Tending):** In the *Bhagavad Gītā*, *Karma Yoga* is the practice of wholehearted, skillful action performed without clinging to results or external scores. Freed from needing a finish line or an audience, building tiny pixel-art worlds, generative chiptunes, and deterministic toys becomes pure, restorative play—a quiet way of tending to one's own curiosity, joy, and creative agency through the sheer rhythm of making things.
+### Taxonomy of the Nine *Rasas* (नवरस)
 
-* **Sacred Geometry & Harmonic Sound as Sensory Sanctuary:** Symmetric radial lattices, exact integer proportions (`FP_OPS = 0`), and gentle, sub-680 Hz Just Intonation intervals create a calm, unhurried playground for an overtaxed nervous system. Exploring balanced geometric forms and resonant harmonic ratios offers a safe, tactile space to down-regulate, experiment freely, and let play restore inner coherence.
+Together, the nine *Rasas* provide a non-judgmental emotional vocabulary across radial coordinates and cue-sport geometry:
 
+1. **`AXIS_0` — Śānta (शान्त) [Center]:** Peace and equilibrium; mental stillness when agitation subsides, serving as the `(0, 0)` invariant origin where all trajectories return to rest.
+2. **`AXIS_1` — Śṛṅgāra (शृङ्गार) [`0°` North / `12:00`]:** Love and aesthetic grace; warmth, devotion, and magnetic alignment with beauty.
+3. **`AXIS_2` — Vīra (वीर) [`45°` North-East / `01:30`]:** Courage and heroic resolve; moral backbone and steady commitment to ethical action.
+4. **`AXIS_3` — Raudra (रौद्र) [`90°` East / `03:00`]:** Fury and fierce energy; sharp indignation and high-velocity force confronting injustice.
+5. **`AXIS_4` — Adbhuta (अद्भुत) [`135°` South-East / `04:30`]:** Wonder and awe; curiosity and expanded perspective when discovering multi-rail patterns.
+6. **`AXIS_5` — Bībhatsa (बीभत्स) [`180°` South / `06:00`]:** Disgust and aversion; visceral recoil, heavy draw friction, and firm boundary-setting against harm.
+7. **`AXIS_6` — Bhaya (भय) [`225°` South-West / `07:30`]:** Fear and vigilant caution; heightened alertness and careful navigation under uncertainty.
+8. **`AXIS_7` — Karuṇā (करुणा) [`270°` West / `09:00`]:** Compassion and sorrow; grief, empathy, and feather-light tenderness toward suffering.
+9. **`AXIS_8` — Hāsya (हास्य) [`315°` North-West / `10:30`]:** Joy and levity; playfulness, humor, and effortless recovery without bitterness.
 
-### Taxonomy of the Nine *Rasas* in the Lattice
-
-Together, the nine *Rasas* (नवरस) provide a non-judgmental emotional vocabulary spanning the full spectrum of human response—from heavy protective states (*Bhaya*, *Raudra*, *Bībhatsa*) to expansive and connective ones (*Karuṇā*, *Vīra*, *Hāsya*, *Adbhuta*, *Śṛṅgāra*):
-
-| Axis | *Rasa* (Sanskrit / Devanagari) | Core Meaning | Everyday Human Experience & Lattice Role |
-|---|---|---|---|
-| **`AXIS_0`** | **Śānta** (शान्त) | Peace / Equilibrium | Quiet stillness, clarity, and mental steadiness when agitation subsides (the unmoved `(0, 0)` origin). |
-| **`AXIS_1`** | **Śṛṅgāra** (शृङ्गार) | Love / Aesthetic Grace | Warmth, affection, devotion, tenderness, and appreciation of beauty (`0°` North vector). |
-| **`AXIS_2`** | **Vīra** (वीर) | Courage / Heroic Resolve | Moral backbone, determination, confidence, and steady energy to act ethically (`45°` North-East vector). |
-| **`AXIS_3`** | **Raudra** (रौद्र) | Fury / Fierce Energy | Sharp anger, righteous indignation, heat, and the impulse to confront threat or injustice (`90°` East vector). |
-| **`AXIS_4`** | **Adbhuta** (अद्भुत) | Wonder / Awe | Curiosity, astonishment, and the sudden expansion of perspective when encountering the extraordinary (`135°` South-East vector). |
-| **`AXIS_5`** | **Bībhatsa** (बीभत्स) | Disgust / Aversion | Visceral recoil, discernment, and boundary-setting against what is harmful or toxic (`180°` South vector). |
-| **`AXIS_6`** | **Bhaya** (भय) | Fear / Vigilant Caution | Anxiety, vulnerability, and heightened alertness in the face of danger or uncertainty (`225°` South-West vector). |
-| **`AXIS_7`** | **Karuṇā** (करुणा) | Compassion / Sorrow | Grief, empathy, and deep tenderness toward suffering—both one's own and others' (`270°` West vector). |
-| **`AXIS_8`** | **Hāsya** (हास्य) | Joy / Levity | Humor, playfulness, laughter, and the capacity to spot absurdity without bitterness (`315°` North-West vector). |
 
 
 ---
@@ -166,5 +163,5 @@ Much of this constellation is prototyped, audited, and maintained directly on a 
 * **Ecosystem Refactors & Lineage:** Noted to [`EternitiesAi`](https://github.com/EternitiesAi) & [`8b-is`](https://github.com/8b-is).
 
 ---
-Maintainer: Borealis S. Hedling · County Dublin, Ireland · Version: v3.4 (December 2026) · Non-Activating Identity Surface (NDH.README.SPECTRAL.INVARIANT.V3.4)
+Maintainer: Borealis S. Hedling · County Dublin, Ireland · Version: v3.5 (December 2026) · Non-Activating Identity Surface (NDH.README.SPECTRAL.INVARIANT.V3.5)
 
