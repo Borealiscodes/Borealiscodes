@@ -71,7 +71,7 @@ Together, the nine *Rasas* provide a non-judgmental emotional vocabulary across 
 6. **`AXIS_5` — Bībhatsa (बीभत्स) [`180°` South / `06:00`]:** Disgust and aversion; visceral recoil, heavy draw friction, and firm boundary-setting against harm.
 7. **`AXIS_6` — Bhaya (भय) [`225°` South-West / `07:30`]:** Fear and vigilant caution; heightened alertness and careful navigation under uncertainty.
 8. **`AXIS_7` — Karuṇā (करुणा) [`270°` West / `09:00`]:** Compassion and sorrow; grief, empathy, and feather-light tenderness toward suffering.
-9. **`AXIS_8` — Hāsya (हास्य) [`315°` North-West / `10:30`]:** Joy and levity; playfulness, humor, and effortless recovery without bitterness.
+9. **`AXIS_8` — Hāsya (हास्य) [`315°` North-West / `10:30`]:** Joy and levity; playfulness, humor, and recovery without bitterness.
 
 
 
