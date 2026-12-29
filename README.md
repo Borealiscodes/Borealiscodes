@@ -1,6 +1,6 @@
 # 🌌 Borealis S. Hedling — Don't Panic (Spectral-Invariant & Creative Healing Edition)
 
-> *Note: This profile functions as a **living identity surface**—updated continuously as new prototypes land, older assumptions get falsified, and active sprints move forward. With 218 repositories in the cabinet, many projects, detours, and standalone experiments are not overtly listed here—browse the repository tab directly to see the full collection.*
+> *Note: This profile functions as a **living identity surface**—updated continuously as new prototypes land, older assumptions get falsified, and active sprints move forward. With 218  (some research forks) repositories in the cabinet, many projects, detours, and standalone experiments are not overtly listed here—browse the repository tab directly to see the full collection.*
 
 Welcome, traveler. Bring a towel, a cup of tea, and a healthy suspicion of software that claims to be conscious.
 
@@ -9,7 +9,7 @@ Most modern AI stacks behave like a panicked researcher licking a bridge to test
 ---
 ## 🗄️ A Digital Cabinet of Curiosities (Where Pure Math Meets Pixel Art)
 
-If you browse the 218 repositories here, you might wonder how formal theorem proofs, Freedom of Information indexers, felt-piano pinball games, and interactive calligraphy canvases ended up under the same roof.
+If you browse the 218 (some research forks) repositories here, you might wonder how formal theorem proofs, Freedom of Information indexers, felt-piano pinball games, and interactive calligraphy canvases ended up under the same roof.
 
 Think of this profile less as a polished corporate product suite and more as an open-source *wunderkammer*—a digital cabinet of curiosities documenting an evolution from speculative AI geometry to deterministic, bare-metal engineering.
 
